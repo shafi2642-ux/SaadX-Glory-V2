@@ -2224,7 +2224,7 @@ async def create_four_accounts(region: str, clan_id: str, count: int = 4, passwo
             lambda: AccountGenerator.generate_batch(
                 count=count,
                 region=region,
-                prefix="halls_",
+                prefix="halls__",
                 active_mode=True,
                 callback=_prog
             )
